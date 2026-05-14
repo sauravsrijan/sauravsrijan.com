@@ -1,0 +1,14 @@
+.menu {
+    align-items: center;
+}
+
+.menu li {
+    display: flex;
+    align-items: center;
+}
+
+.menu .theme-toggle {
+    display: inline-flex;
+    align-items: center;
+    line-height: 1;
+}
